@@ -14,3 +14,39 @@ Connect with me
 
 - GitHub: https://github.com/mathimalar2005
 - LinkedIn: https://www.linkedin.com/in/mathimalar-s-1b3834332?utm_source=share_via&utm_content=profile&utm_medium=member_android
+
+---
+
+## 🛠️ Tech Stack & Tools
+
+### Programming Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=java,python,c" />
+</p>
+
+### Development
+<p>
+  <img src="https://skillicons.dev/icons?i=react,mysql,html,css" />
+</p>
+
+### Tools & Platforms
+<p>
+  <img src="https://skillicons.dev/icons?i=vscode,visualstudio,docker,git,github" />
+</p>
+
+### AI & Automation
+<p>
+  Machine Learning • AI Agents • n8n • Generative AI
+</p>
+
+---
+
+## 📊 GitHub Statistics
+
+<p>
+  <img src="https://github-readme-stats.vercel.app/api?username=mathimalar2005&show_icons=true&theme=tokyonight" />
+</p>
+
+<p>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mathimalar2005&layout=compact&theme=tokyonight" />
+</p>
