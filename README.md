@@ -40,9 +40,6 @@ Connect with me
 </p>
 
 ---
-
-## 📊 GitHub Statistics
-
 ## 📊 GitHub Statistics
 
 <p align="center">
